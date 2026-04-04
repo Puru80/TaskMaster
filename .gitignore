@@ -37,3 +37,5 @@ build/
 
 *.txt
 AGENTS.md
+
+*.class
